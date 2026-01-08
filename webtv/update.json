@@ -2,6 +2,6 @@
   "versionCode": 2,
   "versionName": "1.1",
   "updateContent": "1. 优化播放体验\n2. 增加频道列表\n3. 修复已知问题",
-  "url": "https://gitee.com/sweetds/tutu/raw/master/webtv/app-release.apk",
+  "url": "https://github.com/kklvdvd/tutu/raw/refs/heads/main/webtv/app-release.apk",
   "force": false
 }
